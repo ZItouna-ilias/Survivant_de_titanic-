@@ -1,0 +1,41 @@
+artifact_path: file:C:/Users/PC/Desktop/machine learning/titanic/mlruns/1/models/m-c2db93a5915e4c15a73ebfac02c0e5fb/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.1
+is_signature_from_type_hint: false
+mlflow_version: 3.8.1
+model_id: m-c2db93a5915e4c15a73ebfac02c0e5fb
+model_size_bytes: 56749
+model_uuid: m-c2db93a5915e4c15a73ebfac02c0e5fb
+prompts: null
+run_id: 4b4f1711008d424b9226cfccc1b6a539
+signature:
+  inputs: '[{"type": "double", "name": "Age", "required": true}, {"type": "long",
+    "name": "SibSp", "required": true}, {"type": "long", "name": "Parch", "required":
+    true}, {"type": "double", "name": "Fare", "required": true}, {"type": "double",
+    "name": "FamilySize", "required": true}, {"type": "boolean", "name": "Sex_male",
+    "required": true}, {"type": "boolean", "name": "Embarked_Q", "required": true},
+    {"type": "boolean", "name": "Embarked_S", "required": true}, {"type": "boolean",
+    "name": "Title_Miss", "required": true}, {"type": "boolean", "name": "Title_Mr",
+    "required": true}, {"type": "boolean", "name": "Title_Mrs", "required": true},
+    {"type": "boolean", "name": "Title_Rare", "required": true}, {"type": "boolean",
+    "name": "AgeGroup_Teen", "required": true}, {"type": "boolean", "name": "AgeGroup_Adult",
+    "required": true}, {"type": "boolean", "name": "AgeGroup_MiddleAged", "required":
+    true}, {"type": "boolean", "name": "AgeGroup_Senior", "required": true}, {"type":
+    "boolean", "name": "Pclass_2", "required": true}, {"type": "boolean", "name":
+    "Pclass_3", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-02-14 19:45:34.305906'
